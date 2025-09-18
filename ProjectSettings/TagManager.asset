@@ -3,16 +3,17 @@
 --- !u!78 &1
 TagManager:
   serializedVersion: 3
-  tags: []
+  tags:
+  - Enemy
   layers:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - Background
+  - Boundaries
   - Water
   - UI
-  - Objects
-  - Foreground
+  - Player
+  - Enemies
   - 
   - 
   - 
@@ -44,11 +45,17 @@ TagManager:
   - name: Background
     uniqueID: 3387755625
     locked: 0
+  - name: Weapons
+    uniqueID: 3821485917
+    locked: 0
   - name: Objects
     uniqueID: 2574382105
     locked: 0
   - name: Foreground
     uniqueID: 170387043
+    locked: 0
+  - name: UI
+    uniqueID: 663500725
     locked: 0
   m_RenderingLayers:
   - Default

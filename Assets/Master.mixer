@@ -1,0 +1,139 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!244 &-5398721584738117787
+AudioMixerEffectController:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_EffectID: 8c12abcd949e1bc49a28d1a47a71255f
+  m_EffectName: Attenuation
+  m_MixLevel: cad1301516ac3fc42bbaf380d9579243
+  m_Parameters: []
+  m_SendTarget: {fileID: 0}
+  m_EnableWetMix: 0
+  m_Bypass: 0
+--- !u!243 &-1875205542564312928
+AudioMixerGroupController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Music
+  m_AudioMixer: {fileID: 24100000}
+  m_GroupID: c097634f4ff80dd4e8e7821018f1692f
+  m_Children: []
+  m_Volume: ba610a5fc1e2f7341aa1faa512dc18e1
+  m_Pitch: 998be997437776d49abad1ec00b35f93
+  m_Send: 00000000000000000000000000000000
+  m_Effects:
+  - {fileID: 6463031813678013467}
+  m_UserColorIndex: 0
+  m_Mute: 0
+  m_Solo: 0
+  m_BypassEffects: 0
+--- !u!241 &24100000
+AudioMixerController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Master
+  m_OutputGroup: {fileID: 0}
+  m_MasterGroup: {fileID: 24300002}
+  m_Snapshots:
+  - {fileID: 24500006}
+  m_StartSnapshot: {fileID: 24500006}
+  m_SuspendThreshold: -80
+  m_EnableSuspend: 1
+  m_UpdateMode: 0
+  m_ExposedParameters: []
+  m_AudioMixerGroupViews:
+  - guids:
+    - 32015a0e38e461a49baf24a8ad4303fd
+    - 063d7720cc99101438b27ed6870cf921
+    - c097634f4ff80dd4e8e7821018f1692f
+    name: View
+  m_CurrentViewIndex: 0
+  m_TargetSnapshot: {fileID: 24500006}
+--- !u!243 &24300002
+AudioMixerGroupController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Master
+  m_AudioMixer: {fileID: 24100000}
+  m_GroupID: 32015a0e38e461a49baf24a8ad4303fd
+  m_Children:
+  - {fileID: -1875205542564312928}
+  - {fileID: 8727743369990855974}
+  m_Volume: 838e5658ac35f6b4d84ef5379f824c42
+  m_Pitch: de20b29a49bb8bf439ed7cebf7947d0e
+  m_Send: 00000000000000000000000000000000
+  m_Effects:
+  - {fileID: 24400004}
+  m_UserColorIndex: 0
+  m_Mute: 0
+  m_Solo: 0
+  m_BypassEffects: 0
+--- !u!244 &24400004
+AudioMixerEffectController:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_EffectID: 4132113cbfb07fa46bc6f44844bacd29
+  m_EffectName: Attenuation
+  m_MixLevel: 5332f622fb3b045499d1a557f2920591
+  m_Parameters: []
+  m_SendTarget: {fileID: 0}
+  m_EnableWetMix: 0
+  m_Bypass: 0
+--- !u!245 &24500006
+AudioMixerSnapshotController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Snapshot
+  m_AudioMixer: {fileID: 24100000}
+  m_SnapshotID: 066c6c5a27748ab45a62543ccecea758
+  m_FloatValues:
+    ba610a5fc1e2f7341aa1faa512dc18e1: -9.833286
+  m_TransitionOverrides: {}
+--- !u!244 &6463031813678013467
+AudioMixerEffectController:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_EffectID: 78a3e4cf9f88eb94599ae34d3f87c623
+  m_EffectName: Attenuation
+  m_MixLevel: 3391d0777befe4d498365b9d858aa6d5
+  m_Parameters: []
+  m_SendTarget: {fileID: 0}
+  m_EnableWetMix: 0
+  m_Bypass: 0
+--- !u!243 &8727743369990855974
+AudioMixerGroupController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Effects
+  m_AudioMixer: {fileID: 24100000}
+  m_GroupID: 063d7720cc99101438b27ed6870cf921
+  m_Children: []
+  m_Volume: f07c0092f2ca3cd499f46623472afa65
+  m_Pitch: f85729fc8618b9844b6126a9de21d0a0
+  m_Send: 00000000000000000000000000000000
+  m_Effects:
+  - {fileID: -5398721584738117787}
+  m_UserColorIndex: 0
+  m_Mute: 0
+  m_Solo: 0
+  m_BypassEffects: 0

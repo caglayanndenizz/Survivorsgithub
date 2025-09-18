@@ -1,0 +1,679 @@
+fileFormatVersion: 2
+guid: d8e19acf5b2177447b6b943198475f40
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8322472425146762040
+    second: Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320
+      Wailmer_0
+  - first:
+      213: 4654044800356279902
+    second: Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320
+      Wailmer_1
+  - first:
+      213: 360059944337324525
+    second: Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320
+      Wailmer_2
+  - first:
+      213: -5177024973356410024
+    second: Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320
+      Wailmer_3
+  - first:
+      213: 4532117756739183311
+    second: Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320
+      Wailmer_4
+  - first:
+      213: 823618453684208395
+    second: Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320
+      Wailmer_5
+  - first:
+      213: 6332029980408801551
+    second: Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320
+      Wailmer_6
+  - first:
+      213: -4163655245399711908
+    second: Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320
+      Wailmer_7
+  - first:
+      213: 1830371920733366731
+    second: Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320
+      Wailmer_8
+  - first:
+      213: 414371656973830503
+    second: Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320
+      Wailmer_9
+  - first:
+      213: -6773267333218611912
+    second: Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320
+      Wailmer_10
+  - first:
+      213: -8709965195452923186
+    second: Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320
+      Wailmer_11
+  - first:
+      213: 5702847969349734602
+    second: Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320
+      Wailmer_12
+  - first:
+      213: -920164075406720029
+    second: Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320
+      Wailmer_13
+  - first:
+      213: -6020045295931565239
+    second: Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320
+      Wailmer_14
+  - first:
+      213: 6432424334595510753
+    second: Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320
+      Wailmer_15
+  - first:
+      213: 5002148044775677037
+    second: Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320
+      Wailmer_16
+  - first:
+      213: 3460869229699014185
+    second: Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320
+      Wailmer_17
+  - first:
+      213: 202937107794911282
+    second: Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320
+      Wailmer_18
+  - first:
+      213: -2196354801215820806
+    second: Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320
+      Wailmer_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320
+        Wailmer_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 179
+        width: 92
+        height: 56
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8334bd9839c5f7370800000000000000
+      internalID: 8322472425146762040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320
+        Wailmer_1
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 179
+        width: 82
+        height: 56
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e566df5761d769040800000000000000
+      internalID: 4654044800356279902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320
+        Wailmer_2
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 179
+        width: 81
+        height: 56
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de9b2189c903ff400800000000000000
+      internalID: 360059944337324525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320
+        Wailmer_3
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 179
+        width: 86
+        height: 56
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85bd3cd37338728b0800000000000000
+      internalID: -5177024973356410024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320
+        Wailmer_4
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 179
+        width: 94
+        height: 56
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc2edaa661155ee30800000000000000
+      internalID: 4532117756739183311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320
+        Wailmer_5
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 179
+        width: 109
+        height: 56
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b03cd42be941e6b00800000000000000
+      internalID: 823618453684208395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320
+        Wailmer_6
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 179
+        width: 114
+        height: 56
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f09e369f7b3efd750800000000000000
+      internalID: 6332029980408801551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320
+        Wailmer_7
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 121
+        width: 113
+        height: 57
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5f12c24d99b736c0800000000000000
+      internalID: -4163655245399711908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320
+        Wailmer_8
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 58
+        width: 81
+        height: 56
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc9692e6099c66910800000000000000
+      internalID: 1830371920733366731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320
+        Wailmer_9
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 58
+        width: 86
+        height: 56
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7694aea93d420c500800000000000000
+      internalID: 414371656973830503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320
+        Wailmer_10
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 58
+        width: 94
+        height: 56
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83d4fba2f358002a0800000000000000
+      internalID: -6773267333218611912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320
+        Wailmer_11
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 58
+        width: 109
+        height: 56
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec243075dccff1780800000000000000
+      internalID: -8709965195452923186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320
+        Wailmer_12
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 58
+        width: 114
+        height: 56
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac0162d5306942f40800000000000000
+      internalID: 5702847969349734602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320
+        Wailmer_13
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 58
+        width: 92
+        height: 56
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e38e4e06abea33f0800000000000000
+      internalID: -920164075406720029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320
+        Wailmer_14
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 58
+        width: 81
+        height: 56
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94bdc3ce2b0847ca0800000000000000
+      internalID: -6020045295931565239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320
+        Wailmer_15
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 109
+        height: 56
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e1d4241adf844950800000000000000
+      internalID: 6432424334595510753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320
+        Wailmer_16
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 1
+        width: 114
+        height: 56
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6cd4cae4233b6540800000000000000
+      internalID: 5002148044775677037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320
+        Wailmer_17
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 1
+        width: 109
+        height: 56
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92e1a4a5a3a770030800000000000000
+      internalID: 3460869229699014185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320
+        Wailmer_18
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 1
+        width: 92
+        height: 56
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2306cdd693af0d200800000000000000
+      internalID: 202937107794911282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320
+        Wailmer_19
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 1
+        width: 82
+        height: 56
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afbaec0f1faf481e0800000000000000
+      internalID: -2196354801215820806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9966f17ad5a2ed14faf116fc52e33428
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320 Wailmer_0: 8322472425146762040
+      Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320 Wailmer_1: 4654044800356279902
+      Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320 Wailmer_10: -6773267333218611912
+      Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320 Wailmer_11: -8709965195452923186
+      Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320 Wailmer_12: 5702847969349734602
+      Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320 Wailmer_13: -920164075406720029
+      Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320 Wailmer_14: -6020045295931565239
+      Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320 Wailmer_15: 6432424334595510753
+      Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320 Wailmer_16: 5002148044775677037
+      Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320 Wailmer_17: 3460869229699014185
+      Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320 Wailmer_18: 202937107794911282
+      Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320 Wailmer_19: -2196354801215820806
+      Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320 Wailmer_2: 360059944337324525
+      Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320 Wailmer_3: -5177024973356410024
+      Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320 Wailmer_4: 4532117756739183311
+      Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320 Wailmer_5: 823618453684208395
+      Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320 Wailmer_6: 6332029980408801551
+      Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320 Wailmer_7: -4163655245399711908
+      Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320 Wailmer_8: 1830371920733366731
+      Custom _ Edited - Pokemon Customs - Third Generation Pokemon - #0320 Wailmer_9: 414371656973830503
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
